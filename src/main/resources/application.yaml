@@ -8,3 +8,16 @@ eureka:
   client:
     register-with-eureka: false
     fetch-registry: false
+
+management:
+  info:
+    env.enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+info:
+  app.name: AlgaShop Service Registry
